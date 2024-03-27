@@ -1,6 +1,8 @@
 Meeting minutes page
 
-#Orion Meeting 1 09/02/2024
+# Spring 1
+
+# Orion Meeting 1 09/02/2024
 This meeting was held online on Discord from 19:00 to 19:20 (total:20min)
 
 Introduction of each member
@@ -12,14 +14,14 @@ Exchanges contact information
 
 
 
-#Orion Meeting 2 09/02/2024
+# Orion Meeting 2 09/02/2024
 This meeting was held during the lab from 14:45 to 16:25 (total: 1h40min
 
 
 
 
 
-#Orion Team meeting 3 10/02/2024
+# Orion Team meeting 3 10/02/2024
 This team meeting was done on discord online from 22:00 to 22:30 (total: 30min)
 
 
@@ -28,7 +30,7 @@ This team meeting was done on discord online from 22:00 to 22:30 (total: 30min)
 
 
 
-#Orion Team Meeting 4 11/02/2024
+# Orion Team Meeting 4 11/02/2024
 
 This meeting was done on Discord online from 16:00 to 16:30 (total: 30min)
 
@@ -53,7 +55,7 @@ Finishing Section 3 of the template
 
 
 
-#Orion Team Meeting 5 12/02/2024
+# Orion Team Meeting 5 12/02/2024
 
 This meeting was done on Discord online from 22:00 to 22:30 (total: 30min)
 
