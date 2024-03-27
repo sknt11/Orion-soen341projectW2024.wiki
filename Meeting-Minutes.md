@@ -1,6 +1,6 @@
 Meeting minutes page
 
-Orion Meeting 1 09/02/2024
+#Orion Meeting 1 09/02/2024
 This meeting was held online on Discord from 19:00 to 19:20 (total:20min)
 
 Introduction of each member
@@ -12,50 +12,17 @@ Exchanges contact information
 
 
 
-Orion Meeting 2 09/02/2024
-This meeting was held during the lab from 14:45 to 16:25 (total: 1h40min)
-
-During the lab we talked about the different task everyone will take for the aroject approach and technology template:
-
-Matia
-
-Section 4 and 5
-Any choice of 1 user story
-Jadon
-
-Section 2
-Any choice of 2 user story
-Khaled
-
-Section 3
-Any choice of 1 user story
-Safaa
-
-Section 1 and 6
-Any choice of 2 user story
+#Orion Meeting 2 09/02/2024
+This meeting was held during the lab from 14:45 to 16:25 (total: 1h40min
 
 
 
 
 
-Orion Team meeting 3 10/02/2024
+#Orion Team meeting 3 10/02/2024
 This team meeting was done on discord online from 22:00 to 22:30 (total: 30min)
 
-Each team member spoke about what they will be working on for the day:
 
-Matia
-
-Working on Section 2 of the template
-Jadon
-
-Working on a file and template for the log sheet
-Khaled
-
-Working on Section 3 of the template
-Doing research of the different technologies
-Safaa
-
-Working on Section 1 of the Template
 
 
 
@@ -204,7 +171,7 @@ Agenda
 
 
 
-Sprint 3
+# Sprint 3
 # Orion Meeting 1 
 Date: [18/02/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
