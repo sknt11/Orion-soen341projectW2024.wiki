@@ -1,6 +1,5 @@
 Meeting minutes page
 
-# Spring 1
 
 # Orion Meeting 1 09/02/2024
 This meeting was held online on Discord from 19:00 to 19:20 (total:20min)
@@ -21,7 +20,7 @@ This meeting was held during the lab from 14:45 to 16:25 (total: 1h40min
 
 
 
-# Orion Team meeting 3 10/02/2024
+# Orion Meeting 3 10/02/2024
 This team meeting was done on discord online from 22:00 to 22:30 (total: 30min)
 
 
@@ -30,7 +29,7 @@ This team meeting was done on discord online from 22:00 to 22:30 (total: 30min)
 
 
 
-# Orion Team Meeting 4 11/02/2024
+# Orion Meeting 4 11/02/2024
 
 This meeting was done on Discord online from 16:00 to 16:30 (total: 30min)
 
@@ -55,7 +54,7 @@ Finishing Section 3 of the template
 
 
 
-# Orion Team Meeting 5 12/02/2024
+# Orion Meeting 5 12/02/2024
 
 This meeting was done on Discord online from 22:00 to 22:30 (total: 30min)
 
@@ -83,7 +82,7 @@ Khaled
 
 
 
-# Orion Meeting 1 
+# Orion Meeting 1 11/02/2024
 Date: [11/02/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
 
@@ -101,7 +100,7 @@ Agenda
 
 
 
-# Orion Meeting 2
+# Orion Meeting 2 18/02/2024
 Date: [18/02/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
 
@@ -119,7 +118,7 @@ Agenda
 
 
 
-# Orion Meeting 3 
+# Orion Meeting 3 24/02/2024
 Date: [24/02/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
 
@@ -139,7 +138,7 @@ Agenda
 
 
 
-# Orion Meeting 4
+# Orion Meeting 4 10/03/2024
 Date: [10/03/2024]
 Time: [20:00] to [15:30] (Total Duration: 30mins)
 
@@ -157,7 +156,7 @@ Agenda
 
 
 
-# Orion Meeting 5 
+# Orion Meeting 5 11/03/2024
 Date: [11/03/2024]
 Time: [20:00] to [23:30] (Total Duration: 3hrs30mins)
 
@@ -173,7 +172,7 @@ Agenda
 
 
 
-# Sprint 3
+# Sprint 3 18/02/2024
 # Orion Meeting 1 
 Date: [18/02/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
@@ -193,7 +192,7 @@ Agenda
 
 
 
-# Orion Meeting 2
+# Orion Meeting 2 25/03/2024
 Date: [25/03/2024]
 Time: [15:00] to [15:30] (Total Duration: 30mins)
 
