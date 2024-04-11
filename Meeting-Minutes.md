@@ -205,3 +205,78 @@ Agenda
 - Review Sprint 3 guidelines and core features to be implemented.
 - Plan development and testing for each core feature
 - Update on things left to do for final sprint
+
+
+
+
+
+# Orion Meeting 1 Date: [01/04/2024] 
+Time: [14:45] to [16:30] (Total Duration: 1h45 )
+
+Attendance: Jadon, Matia, Khaled, Safaa
+
+Place : Online discord meeting
+
+Description:
+
+During this meeting, we established what was the feature we should implement for the following sprint (sprint 4). We separated user stories into tasks and allocated to each member.
+
+What the team will work on:
+
+Tasks (Jadon): Will work on unit tests for the new methods in the backend.
+Tasks (Khaled): Will work on implementing the new feature in the front end (reservation sharing system).
+Tasks (Safaa): Work on changing the backend structure to handle the new reservation model.
+Tasks (Matia): Work on gathering information that will help us implement the car sharing system.
+Plans for next meeting
+
+Plan development and testing for the new core feature.
+Review researched information and documentation for implementation.
+
+
+
+
+
+# Orion Meeting 2 Date: [06/04/2024] 
+Time: [14:00] to [15:00] (Total Duration: 1h )
+
+Attendance: Jadon, Matia, Khaled, Safaa
+
+Place : Concorida Library
+
+Description:
+
+During this meeting, we updated eachother on the tasks we are on and the advancement of the implementation of the car sharing system.
+
+What the team did and what they will work on:
+
+Tasks (Jadon): Did some diagrams to help us with the process and worked on unit tests. Will fix unit tests for the new methods in the backend.
+Tasks (Khaled): Is still working on the car sharing system in the front end, some stylings are still needed.
+Tasks (Safaa): Changed the backend to handle the new model, will work on some other changes to have a better structure.
+Tasks (Matia): Presented the researched information for the car sharing system (how it is done in other applications). Will continue to provide help on documentation.
+Plans for next meeting
+
+Plan development and testing for the new core feature.
+Review researched information and documentation for implementation.
+Split presentation
+
+
+
+
+
+# Orion Meeting 3 Date: [09/04/2024] 
+Time: [13:35] to [15:30] (Total Duration: 1h55 )
+
+Attendance: Jadon, Matia, Khaled, Safaa
+
+Place : In person meeting at Concordia
+
+Description:
+
+During this meeting, we separated the tasks and how the presentation should go on, who will say what.
+
+What the team will work on:
+
+Tasks (Jadon): Finished with unit tests. Will present the slides on process overview.
+Tasks (Khaled): Done with the front end for car sharing system. Will present slides on product overview.
+Tasks (Safaa): Done with the backend for car sharing system. Will present the intro and the solution overview.
+Tasks (Matia): Will present the demo for the reservation feature during presentation.
